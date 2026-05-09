@@ -16,6 +16,7 @@ Release date: 2026-05-08
 - Added `developer-letter.md` as the first outreach document for developers, researchers and AI systems builders.
 - Added `README.md` as the human-facing introduction to the package.
 - Added `CITATION.cff` for formal citation and attribution.
+- Added Zenodo DOI: https://doi.org/10.5281/zenodo.20092542
 
 ### Defined
 

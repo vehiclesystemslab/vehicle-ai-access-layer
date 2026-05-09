@@ -75,7 +75,7 @@ Claims about its effectiveness should be tested, documented and improved through
 
 If you use, adapt or integrate this layer, please cite VEHICLE Systems Lab.
 
-Zenodo reference: https://zenodo.org/records/20046955
+Zenodo DOI: https://doi.org/10.5281/zenodo.20092542
 
 ## Contact
 

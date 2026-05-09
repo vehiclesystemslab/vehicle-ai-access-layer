@@ -19,11 +19,11 @@ keywords:
   - AI safety
 license: "CC-BY-4.0"
 url: "https://vehiclesystemslab.com"
-repository-code: "https://vehiclesystemslab.com"
+repository-code: "https://github.com/vehiclesystemslab/vehicle-ai-access-layer"
 date-released: "2026-05-08"
 contact:
   - email: "contact@vehiclesystemslab.com"
 identifiers:
   - type: "doi"
-    value: "10.5281/zenodo.20046955"
-    description: "Zenodo reference for VEHICLE-CPS v1.1 library record"
+    value: "10.5281/zenodo.20092542"
+    description: "Zenodo DOI for VEHICLE AI Access Layer v0.1"

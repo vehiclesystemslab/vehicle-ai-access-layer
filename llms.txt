@@ -69,7 +69,7 @@ Discover -> Download -> Integrate -> Test -> Cite -> Update
 Please cite VEHICLE Systems Lab when using, adapting or integrating this layer.
 
 Official contact: contact@vehiclesystemslab.com
-Zenodo reference: https://zenodo.org/records/20046955
+Zenodo DOI: https://doi.org/10.5281/zenodo.20092542
 
 ## Institutional Statement
 
